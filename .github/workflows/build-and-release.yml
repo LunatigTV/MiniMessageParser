@@ -7,6 +7,6 @@ on:
 
 jobs:
   call-release:
-    uses: LunatigTV/workflows/.github/workflows/release_jitpack.yml@main
+    uses: LunatigTV/workflows/.github/workflows/release-jitpack.yml@main
     with:
       prebuild: true
